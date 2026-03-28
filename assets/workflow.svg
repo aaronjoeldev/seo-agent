@@ -1,0 +1,42 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="300" rx="18" fill="#0E1624"/>
+
+  <g font-family="Arial, sans-serif" font-size="14" fill="#D7E8F8">
+    <rect x="40" y="110" width="180" height="80" rx="12" fill="#1B2A40" stroke="#355073"/>
+    <text x="77" y="145">Input Target</text>
+    <text x="66" y="167" fill="#9CC4E8">domain, locale, GSC</text>
+
+    <rect x="260" y="110" width="180" height="80" rx="12" fill="#1B2A40" stroke="#355073"/>
+    <text x="309" y="145">Fetch Data</text>
+    <text x="285" y="167" fill="#9CC4E8">GSC, SERP, CWV</text>
+
+    <rect x="480" y="110" width="180" height="80" rx="12" fill="#1B2A40" stroke="#355073"/>
+    <text x="518" y="145">Compute Deltas</text>
+    <text x="523" y="167" fill="#9CC4E8">vs. last snapshot</text>
+
+    <rect x="700" y="110" width="180" height="80" rx="12" fill="#1B2A40" stroke="#355073"/>
+    <text x="727" y="145">Prioritize Wins</text>
+    <text x="719" y="167" fill="#9CC4E8">keywords + LP mapping</text>
+
+    <rect x="920" y="110" width="240" height="80" rx="12" fill="#193A36" stroke="#2C7A6A"/>
+    <text x="975" y="145">Write Report</text>
+    <text x="949" y="167" fill="#9CE6D8">markdown + next actions</text>
+  </g>
+
+  <g stroke="#56A3FF" stroke-width="3" stroke-linecap="round">
+    <path d="M225 150H255"/>
+    <path d="M445 150H475"/>
+    <path d="M665 150H695"/>
+    <path d="M885 150H915"/>
+  </g>
+
+  <g fill="#56A3FF">
+    <path d="M252 145L262 150L252 155Z"/>
+    <path d="M472 145L482 150L472 155Z"/>
+    <path d="M692 145L702 150L692 155Z"/>
+    <path d="M912 145L922 150L912 155Z"/>
+  </g>
+
+  <text x="42" y="42" fill="#EEF5FF" font-family="Arial, sans-serif" font-size="22" font-weight="700">How it works</text>
+  <text x="42" y="66" fill="#9CC4E8" font-family="Arial, sans-serif" font-size="13">From raw SEO signals to prioritized implementation guidance</text>
+</svg>

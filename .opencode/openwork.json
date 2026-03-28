@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "seo-agent",
+    "preset": "starter"
+  },
+  "authorizedRoots": [
+    "/Users/XX/Projects/seo-agent"
+  ],
+  "messaging": {
+    "enabled": true
+  }
+}
