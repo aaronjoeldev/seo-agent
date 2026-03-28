@@ -10,31 +10,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/<OWNER>/<REPO>/stargazers">
-    <img alt="GitHub stars" src="https://img.shields.io/github/stars/<OWNER>/<REPO>?style=for-the-badge" />
+  <a href="https://github.com/aaronjoeldev/seo-agent/stargazers">
+    <img alt="GitHub stars" src="https://img.shields.io/github/stars/aaronjoeldev/seo-agent?style=for-the-badge" />
   </a>
-  <a href="https://github.com/<OWNER>/<REPO>/network/members">
-    <img alt="GitHub forks" src="https://img.shields.io/github/forks/<OWNER>/<REPO>?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/<OWNER>/<REPO>/issues">
-    <img alt="GitHub issues" src="https://img.shields.io/github/issues/<OWNER>/<REPO>?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/<OWNER>/<REPO>/blob/main/LICENSE">
-    <img alt="License" src="https://img.shields.io/github/license/<OWNER>/<REPO>?style=for-the-badge" />
+  <a href="https://github.com/aaronjoeldev/seo-agent/network/members">
+    <img alt="GitHub forks" src="https://img.shields.io/github/forks/aaronjoeldev/seo-agent?style=for-the-badge" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/<OWNER>/<REPO>/stargazers">Star</a>
+  <a href="https://github.com/aaronjoeldev/seo-agent/stargazers">Star</a>
   ·
-  <a href="https://github.com/<OWNER>/<REPO>/fork">Fork</a>
-  ·
-  <a href="https://github.com/<OWNER>/<REPO>/issues">Report Issue</a>
-  ·
-  <a href="https://github.com/<OWNER>/<REPO>/issues/new">Request Feature</a>
+  <a href="https://github.com/aaronjoeldev/seo-agent/fork">Fork</a>
 </p>
-
-> Replace `<OWNER>/<REPO>` after publishing to GitHub so badges/buttons resolve correctly.
 
 ## What this repo includes
 
@@ -140,7 +128,3 @@ seo-reports/<domain>/
   keywords/<topic>-YYYY-MM-DD.md
   competitors/<domain>-YYYY-MM-DD.md
 ```
-
-## Contributing
-
-See `CONTRIBUTING.md` for contribution scope, checklist, and commit style.
